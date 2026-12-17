@@ -1,0 +1,16 @@
+##REFRESH AUTO — Evidența comenzilor
+
+##Aplicație pentru gestionarea comenzilor de reparații auto la service-ul **REFRESH AUTO**.
+
+
+##Starea comenzilor: vezi dacă o mașină are comanda `FINALIZATĂ` sau `ÎN LUCRU`
+Informații reparații: vezi ce s-a reparat sau se repară pe fiecare număr de înmatriculare
+Comandă nouă: adaugi număr de înmatriculare, modelul mașinii și problema
+Deviz și locație: vezi oferta/devizul și adresa 
+
+## Etapele de lucru
+1. Cerințe și analiză
+2. Proiectare
+3. Codare
+4. Testare
+5. Mentenanță
